@@ -1,0 +1,94 @@
+// What: 01_Dax_Program Concentration %. Why: Preserves the supplied report measure for ReportData_Course_Status.
+01_Dax_Program Concentration % =
+DIVIDE(
+    MAXX(ALL('ReportData_Course_Status'[CourseID]), [01_Dax_Student Count]),
+    CALCULATE([01_Dax_Student Count], ALL('ReportData_Course_Status'[CourseID]))
+)
+
+// What: 01_Dax_Student Count. Why: Preserves the supplied report measure for ReportData_Course_Status.
+01_Dax_Student Count =
+COUNTROWS('ReportData_Course_Status')
+
+// What: 03_Dax_StudentVisa_Pct. Why: Preserves the supplied report measure for ReportData_Course_Status.
+03_Dax_StudentVisa_Pct =
+DIVIDE(
+    [02_Dax_StudentVisa_Count],
+    CALCULATE(
+        COUNTROWS(ReportData_Course_Status),
+        ReportData_Course_Status[Status] = "Current Student"
+    ),
+    0
+)
+
+// What: 02_Dax_StudentVisa_Count. Why: Preserves the supplied report measure for ReportData_Course_Status.
+02_Dax_StudentVisa_Count =
+CALCULATE(
+    COUNTROWS(ReportData_Course_Status),
+    ReportData_Course_Status[VisaType] = "Student Visa",
+    ReportData_Course_Status[Status] = "Current Student"
+)
+
+// What: 05_Dax_Concentration Title. Why: Preserves the supplied report measure for ReportData_Course_Status.
+05_Dax_Concentration Title =
+"PROGRAM CONCENTRATION - " & [04_Dax_Top Program]
+
+// What: 04_Dax_Top Program. Why: Preserves the supplied report measure for ReportData_Course_Status.
+04_Dax_Top Program =
+CONCATENATEX(
+    TOPN(1, ALL('ReportData_Course_Status'[CourseID]), [01_Dax_Student Count], DESC),
+    'ReportData_Course_Status'[CourseID]
+)
+
+// What: Test_NatTable. Why: Preserves the supplied report measure for ReportData_Course_Status.
+Test_NatTable =
+ADDCOLUMNS(
+    CALCULATETABLE(
+        VALUES('ReportData_Course_Status'[Nationality]),
+        'ReportData_Course_Status'[Status] = "Current Student"
+    ),
+    "N", CALCULATE(COUNTROWS('ReportData_Course_Status'), 'ReportData_Course_Status'[Status] = "Current Student")
+)
+
+// What: 06_Dax_Top Nationality Text. Why: Preserves the supplied report measure for ReportData_Course_Status.
+06_Dax_Top Nationality Text =
+VAR _NatTable =
+    ADDCOLUMNS(
+        CALCULATETABLE(
+            VALUES('ReportData_Course_Status'[Nationality]),
+            'ReportData_Course_Status'[Status] = "Current Student"
+        ),
+        "_NatCount",
+        CALCULATE(
+            COUNTROWS('ReportData_Course_Status'),
+            'ReportData_Course_Status'[Status] = "Current Student"
+        )
+    )VAR _TopRow = TOPN(1, _NatTable, [_NatCount], DESC)
+VAR _TopName =  MAXX(_TopRow, 'ReportData_Course_Status'[Nationality])
+VAR _TopN = MAXX(_TopRow, [_NatCount])
+VAR _Total =
+    CALCULATE(
+        COUNTROWS('ReportData_Course_Status'),
+        'ReportData_Course_Status'[Status] = "Current Student"
+    )
+RETURN
+    IF(
+        _Total = 0,
+        "N/A",
+        _TopName & " - " & _TopN & " (" & FORMAT(DIVIDE(_TopN, _Total), "0.0%") & ")"
+    )
+
+// What: 11_Dax_Avg Age. Why: Preserves the supplied report measure for ReportData_Course_Status.
+11_Dax_Avg Age =
+AVERAGE ( ReportData_Course_Status[Age] )
+
+// What: 12_Dax_Nationality n. Why: Preserves the supplied report measure for ReportData_Course_Status.
+12_Dax_Nationality n =
+CALCULATE ( [01_Dax_Student Count], REMOVEFILTERS ( 'ReportData_Course_Status'[Gender] ) )
+
+// What: 13_Dax_Nationality Avg Age. Why: Preserves the supplied report measure for ReportData_Course_Status.
+13_Dax_Nationality Avg Age =
+CALCULATE ( [11_Dax_Avg Age], REMOVEFILTERS ( 'ReportData_Course_Status'[Gender] ) )
+
+// What: 10_Dax_Student Count. Why: Preserves the supplied report measure for ReportData_Course_Status.
+10_Dax_Student Count =
+DISTINCTCOUNT ( ReportData_Course_Status[StudentId] )

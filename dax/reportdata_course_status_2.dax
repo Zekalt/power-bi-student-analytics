@@ -1,0 +1,163 @@
+// What: 01DAX_Female. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01DAX_Female =
+EXTERNALMEASURE("01DAX_Female", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 02_Dax_Avg Attendance. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+02_Dax_Avg Attendance =
+EXTERNALMEASURE("02_Dax_Avg Attendance", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 03_Dax_Avg Projected Attendance. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+03_Dax_Avg Projected Attendance =
+EXTERNALMEASURE("03_Dax_Avg Projected Attendance", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: Attendance Color. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+Attendance Color =
+EXTERNALMEASURE("Attendance Color", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 01DAX_Female_Percentage. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01DAX_Female_Percentage =
+EXTERNALMEASURE("01DAX_Female_Percentage", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 06_Dax_Avg_Attendance_F. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+06_Dax_Avg_Attendance_F =
+EXTERNALMEASURE("06_Dax_Avg_Attendance_F", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 06_Dax_Avg_Attendance_M. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+06_Dax_Avg_Attendance_M =
+EXTERNALMEASURE("06_Dax_Avg_Attendance_M", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 07_Dax_Gender_Gap. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+07_Dax_Gender_Gap =
+EXTERNALMEASURE("07_Dax_Gender_Gap", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 08_Dax_StudentVisa_Count. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+08_Dax_StudentVisa_Count =
+EXTERNALMEASURE("08_Dax_StudentVisa_Count", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 12_Dax_StudentVisa_Pct. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+12_Dax_StudentVisa_Pct =
+EXTERNALMEASURE("12_Dax_StudentVisa_Pct", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 09DAX_Male. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+09DAX_Male =
+EXTERNALMEASURE("09DAX_Male", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 09DAX_Male_Percentage. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+09DAX_Male_Percentage =
+EXTERNALMEASURE("09DAX_Male_Percentage", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 14_Dax_VisaExpiry_KnownCount. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+14_Dax_VisaExpiry_KnownCount =
+EXTERNALMEASURE("14_Dax_VisaExpiry_KnownCount", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: Percentage:DAX15_Dax_VisaExpiry_KnownPct. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+Percentage:DAX15_Dax_VisaExpiry_KnownPct =
+EXTERNALMEASURE("Percentage:DAX15_Dax_VisaExpiry_KnownPct", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 15_Dax_VisaExpiry_KnownPct. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+15_Dax_VisaExpiry_KnownPct =
+EXTERNALMEASURE("15_Dax_VisaExpiry_KnownPct", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 16_Dax_VisaExpiry_PastCount. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+16_Dax_VisaExpiry_PastCount =
+EXTERNALMEASURE("16_Dax_VisaExpiry_PastCount", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 13_Dax_Count_Number. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+13_Dax_Count_Number =
+EXTERNALMEASURE("13_Dax_Count_Number", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: DAX17_Dax_Course_Pct. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+DAX17_Dax_Course_Pct =
+EXTERNALMEASURE("DAX17_Dax_Course_Pct", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 18_Dax_Course_Label. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+18_Dax_Course_Label =
+EXTERNALMEASURE("18_Dax_Course_Label", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 19_Dax_Risk_Students_Analysed. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+19_Dax_Risk_Students_Analysed =
+EXTERNALMEASURE("19_Dax_Risk_Students_Analysed", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 22_Dax_Medium_Risk _Count. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+22_Dax_Medium_Risk _Count =
+EXTERNALMEASURE("22_Dax_Medium_Risk _Count", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 23_Dax_Risk_Average_Attendance. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+23_Dax_Risk_Average_Attendance =
+EXTERNALMEASURE("23_Dax_Risk_Average_Attendance", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 25_Dax_Risk_Not_Yet_Graded. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+25_Dax_Risk_Not_Yet_Graded =
+EXTERNALMEASURE("25_Dax_Risk_Not_Yet_Graded", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 24_Dax_Risk_Average_Grade. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+24_Dax_Risk_Average_Grade =
+EXTERNALMEASURE("24_Dax_Risk_Average_Grade", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 29_Eng Score Coverage %. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+29_Eng Score Coverage % =
+EXTERNALMEASURE("29_Eng Score Coverage %", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 31_GradeBandColor. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+31_GradeBandColor =
+EXTERNALMEASURE("31_GradeBandColor", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 32_Dax_Data As Of. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+32_Dax_Data As Of =
+EXTERNALMEASURE("32_Dax_Data As Of", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 01_Dax_Student Count 2. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_Dax_Student Count 2 =
+EXTERNALMEASURE("01_Dax_Student Count", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 01_Dax_Program Concentration % 2. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_Dax_Program Concentration % 2 =
+EXTERNALMEASURE("01_Dax_Program Concentration %", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 02_Dax_Top Program. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+02_Dax_Top Program =
+EXTERNALMEASURE("02_Dax_Top Program", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 05_Dax_Concentration Title 2. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+05_Dax_Concentration Title 2 =
+EXTERNALMEASURE("05_Dax_Concentration Title", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 06_Dax_Age Group Label. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+06_Dax_Age Group Label =
+EXTERNALMEASURE("06_Dax_Age Group Label", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 34_RiskTierRowColor. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+34_RiskTierRowColor =
+EXTERNALMEASURE("34_RiskTierRowColor", STRING, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 35_Highly Engaged %. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+35_Highly Engaged % =
+EXTERNALMEASURE("35_Highly Engaged %", DOUBLE, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 36_Dax_Students - High Login Risk. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+36_Dax_Students - High Login Risk =
+EXTERNALMEASURE("36_Dax_Students - High Login Risk", INTEGER, "DirectQuery to AS - [ANONYMIZED MODEL]")
+
+// What: 001_AR00_Students Analysed. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+001_AR00_Students Analysed =
+CALCULATE ( COUNTROWS ( 'ReportData_Course_Status 2' ), KEEPFILTERS ( NOT ISBLANK ( 'ReportData_Course_Status 2'[RiskTier] ) ) )
+
+// What: 001_AR11_Medium Risk. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+001_AR11_Medium Risk =
+CALCULATE ( [001_AR00_Students Analysed], 'ReportData_Course_Status 2'[RiskTier] = "MEDIUM RISK" )
+
+// What: 01_AR04_Reason Attendance. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_AR04_Reason Attendance =
+CALCULATE ( [001_AR10_At Risk], 'ReportData_Course_Status 2'[AttFlag] = "3" )
+
+// What: 01_AR05_Reason Moodle. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_AR05_Reason Moodle =
+CALCULATE ( [001_AR10_At Risk], 'ReportData_Course_Status 2'[LoginFlag] = "3" )
+
+// What: 01_AR06_Reason Grade. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_AR06_Reason Grade =
+CALCULATE ( [001_AR10_At Risk], 'ReportData_Course_Status 2'[GradeFlag] = "3" )
+
+// What: 01_AR08_Reason Count. Why: Preserves the supplied report measure for ReportData_Course_Status 2.
+01_AR08_Reason Count =
+SWITCH ( SELECTEDVALUE ( AR_Reason[Order] ), 1, [01_AR04_Reason Attendance], 2, [01_AR05_Reason Moodle], 3, [01_AR06_Reason Grade] )

@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #1F2937; background: #F4F5F7; }
+.page { display: grid; grid-template-columns: 170px 1fr; width: 1600px; min-height: 900px; align-content: start; }
+.side { background: #1E2A44; color: #fff; padding: 22px 16px; font-size: 13px; }
+.logo { font-weight: 700; letter-spacing: .5px; line-height: 1.2; margin-bottom: 30px; }
+.logo small { display: block; font-weight: 400; opacity: .7; letter-spacing: 0; }
+.slicer { margin-bottom: 22px; }
+.slicer b { display: block; font-size: 11px; text-transform: uppercase; opacity: .7; margin-bottom: 6px; }
+.slicer div { padding: 2px 0; }
+.slicer div::before { content: ""; display: inline-block; width: 10px; height: 10px; border: 1px solid #fff;
+  margin-right: 7px; vertical-align: -1px; }
+.side .note { position: absolute; bottom: 24px; width: 138px; font-size: 11px; opacity: .75; }
+.main { padding: 16px 22px 22px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; }
+h1 { font-size: 24px; color: #1E2A44; }
+.sub { font-size: 12px; color: #6B7280; margin-top: 2px; }
+.asof { font-size: 13px; color: #6B7280; }
+.tabs { display: flex; gap: 6px; justify-content: flex-end; margin: 8px 0 14px; }
+.tabs span { font-size: 12px; padding: 4px 14px; border-radius: 12px; background: #E3E7EC; color: #6B7280; }
+.tabs span.on { background: #1E2A44; color: #fff; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 14px; }
+.kpi { background: #fff; border-radius: 8px; padding: 12px 16px; border-left: 4px solid #1E2A44;
+  box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.kpi .v { font-size: 30px; font-weight: 600; }
+.kpi .l { font-size: 11px; color: #6B7280; text-transform: uppercase; letter-spacing: .3px; }
+.kpi .n { font-size: 11px; color: #6B7280; }
+.grid { display: grid; gap: 14px; align-items: start; }
+.card { background: #fff; border-radius: 8px; padding: 12px 14px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .3px; margin-bottom: 8px; }
+.card .hint { font-size: 11px; color: #6B7280; margin: -4px 0 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 12px; }
+th { background: #1E2A44; color: #fff; font-weight: 600; text-align: left; padding: 5px 6px; }
+td { padding: 4px 6px; border-bottom: 1px solid #E5E7EB; }
+td.num, th.num { text-align: right; }
+tr.total td { font-weight: 700; border-top: 2px solid #1F2937; }
+.legend { font-size: 11px; color: #6B7280; margin-top: 4px; }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 4px 0 10px; }
+.foot { font-size: 11px; color: #6B7280; margin-top: 10px; }
+</style></head><body>
+<div class="page"><aside class="side" style="position:relative">
+<div class="logo">STUDENT<br>ANALYTICS<small>Synthetic demo data</small></div><div class="slicer"><b>Pages</b><div>Offer lifecycle</div><div>CoE compliance</div><div>Intake</div><div>Demographics</div><div>Conversion</div><div>Retention</div></div>
+<div class="note">Every visual uses the same five colours.</div></aside>
+<main class="main"><div class="head"><div><h1>Metric Definitions &amp; Colour Legend</h1><div class="sub">One page that explains every number in the report</div></div>
+<div class="asof">Data as of 22/10/2026</div></div><div class="tabs"><span class="">Definitions</span><span class="">Offer lifecycle</span><span class="">CoE compliance</span><span class="">Intake</span><span class="">Demographics</span><span class="">Conversion</span><span class="">Retention</span></div>
+<div class="kpis"><div class="kpi" style="border-left-color:#D7262B"><div class="l">Red</div><div class="v">Exit / risk</div><div class="n">below 70%, left, refused</div></div><div class="kpi" style="border-left-color:#F28C28"><div class="l">Amber</div><div class="v">Paused / review</div><div class="n">70% to 85%, deferred, pending</div></div><div class="kpi" style="border-left-color:#0F7B6C"><div class="l">Teal</div><div class="v">Progressing</div><div class="n">85% and above, enrolled, completed</div></div><div class="kpi" style="border-left-color:#A7AFB8"><div class="l">Grey</div><div class="v">New / no data</div><div class="n">not enough data to judge</div></div><div class="kpi" style="border-left-color:#1E2A44"><div class="l">Navy</div><div class="v">Brand</div><div class="n">headers and navigation</div></div></div><div class="grid" style="grid-template-columns: 1fr 1fr 1fr"><div class="card" style=""><h2>Offer &amp; CoE</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Offer row</td><td>One course line in the export. A package offer has several.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Offer</td><td>One row per OfferId after the time-aware rule: current, then past, then future; latest start date wins inside a group.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Active CoE</td><td>CoE records not cancelled.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Peak intake</td><td>The intake with the most CoEs issued.</td></tr></table></div><div class="card" style=""><h2>Progression</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Application</td><td>A submitted student application.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Assessed</td><td>An application with a recorded decision.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Enrolled</td><td>An accepted student who became active.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Graduate</td><td>A student recorded as having graduated.</td></tr></table></div><div class="card" style=""><h2>Demographics</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Current student</td><td>Offer in the current segment on the report date.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Age</td><td>Age on the course start date, not today, so history does not drift.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Age group</td><td>&lt;20, 20-24, 25-29, 30-34, 35-39, +40; blank birth date = Check.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Average age by nationality</td><td>Only nationalities with 5 or more students.</td></tr></table></div><div class="card" style=""><h2>Conversion</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Intake</td><td>Trimester from the start month: 9+ = T3, 6+ = T2, else T1.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Commenced</td><td>CoE status shows the student started.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Starts % of CoE</td><td>Commenced / CoEs issued for the intake.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Not started yet</td><td>Future start; left out of intake comparisons.</td></tr></table></div><div class="card" style=""><h2>Attrition</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Cancelled share</td><td>Cancelled CoEs / all CoEs. Mostly students who never started.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>True attrition</td><td>Students who commenced and later left / all who commenced.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Cohort</td><td>First trimester with a graded result.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Return rate T+n</td><td>Share of the cohort with results n trimesters after the first.</td></tr></table></div><div class="card" style=""><h2>Data scope</h2><table><tr><td style='font-weight:600;width:32%;vertical-align:top'>Source</td><td>Generated star schema with synthetic student records.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Report date</td><td>22/10/2026, fixed so the pages are repeatable.</td></tr><tr><td style='font-weight:600;width:32%;vertical-align:top'>Tests</td><td>Every rule above has a unit test in tests/.</td></tr></table></div></div><div class="foot"></div></main></div></body></html>

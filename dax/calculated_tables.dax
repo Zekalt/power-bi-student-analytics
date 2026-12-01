@@ -1,0 +1,167 @@
+// Table: DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200
+// What: DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200. Why: Preserves the supplied calculated table expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200 =
+Calendar(Date(2015,1,1), Date(2015,1,1))
+
+// Table: LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1
+// What: LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1. Why: Preserves the supplied calculated table expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1 =
+Calendar(Date(Year(MIN('CoE and Student'[Date Of Birth])), 1, 1), Date(Year(MAX('CoE and Student'[Date Of Birth])), 12, 31))
+
+// Table: LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc
+// What: LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc. Why: Preserves the supplied calculated table expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc =
+Calendar(Date(Year(MIN('CoE and Student'[English Test Date])), 1, 1), Date(Year(MAX('CoE and Student'[English Test Date])), 12, 31))
+
+// Table: LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c
+// What: LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c. Why: Preserves the supplied calculated table expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c =
+Calendar(Date(Year(MIN('CoE and Student'[Proposed Start Date])), 1, 1), Date(Year(MAX('CoE and Student'[Proposed Start Date])), 12, 31))
+
+// Table: LocalDateTable_36147713-c197-48bf-9940-12730adfedcb
+// What: LocalDateTable_36147713-c197-48bf-9940-12730adfedcb. Why: Preserves the supplied calculated table expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+LocalDateTable_36147713-c197-48bf-9940-12730adfedcb =
+Calendar(Date(Year(MIN('CoE and Student'[Proposed End Date])), 1, 1), Date(Year(MAX('CoE and Student'[Proposed End Date])), 12, 31))
+
+// Table: LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16
+// What: LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16. Why: Preserves the supplied calculated table expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16 =
+Calendar(Date(Year(MIN('CoE and Student'[Actual Start Date])), 1, 1), Date(Year(MAX('CoE and Student'[Actual Start Date])), 12, 31))
+
+// Table: LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325
+// What: LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325. Why: Preserves the supplied calculated table expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325 =
+Calendar(Date(Year(MIN('CoE and Student'[Actual End Date])), 1, 1), Date(Year(MAX('CoE and Student'[Actual End Date])), 12, 31))
+
+// Table: LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817
+// What: LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817. Why: Preserves the supplied calculated table expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817 =
+Calendar(Date(Year(MIN('CoE and Student'[Visa Non Grant Action Date])), 1, 1), Date(Year(MAX('CoE and Student'[Visa Non Grant Action Date])), 12, 31))
+
+// Table: LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0
+// What: LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0. Why: Preserves the supplied calculated table expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0 =
+Calendar(Date(Year(MIN('CoE and Student'[Visa Effective Date])), 1, 1), Date(Year(MAX('CoE and Student'[Visa Effective Date])), 12, 31))
+
+// Table: LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383
+// What: LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383. Why: Preserves the supplied calculated table expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383 =
+Calendar(Date(Year(MIN('CoE and Student'[Visa End Date])), 1, 1), Date(Year(MAX('CoE and Student'[Visa End Date])), 12, 31))
+
+// Table: LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac
+// What: LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac. Why: Preserves the supplied calculated table expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac =
+Calendar(Date(Year(MIN('CoE and Student'[COE Created Date])), 1, 1), Date(Year(MAX('CoE and Student'[COE Created Date])), 12, 31))
+
+// Table: LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c
+// What: LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c. Why: Preserves the supplied calculated table expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c =
+Calendar(Date(Year(MIN('CoE and Student'[COE Last Updated])), 1, 1), Date(Year(MAX('CoE and Student'[COE Last Updated])), 12, 31))
+
+// Table: LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c
+// What: LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c. Why: Preserves the supplied calculated table expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c =
+Calendar(Date(Year(MIN('ReportData_Course_Status'[Visa Expiry])), 1, 1), Date(Year(MAX('ReportData_Course_Status'[Visa Expiry])), 12, 31))
+
+// Table: LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24
+// What: LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24. Why: Preserves the supplied calculated table expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24 =
+Calendar(Date(Year(MIN('ReportData_Course_Status'[DoB])), 1, 1), Date(Year(MAX('ReportData_Course_Status'[DoB])), 12, 31))
+
+// Table: LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1
+// What: LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1. Why: Preserves the supplied calculated table expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1 =
+Calendar(Date(Year(MIN('ReportData_Course_Status'[Start Date])), 1, 1), Date(Year(MAX('ReportData_Course_Status'[Start Date])), 12, 31))
+
+// Table: LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85
+// What: LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85. Why: Preserves the supplied calculated table expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85 =
+Calendar(Date(Year(MIN('ReportData_Course_Status'[Finish Date])), 1, 1), Date(Year(MAX('ReportData_Course_Status'[Finish Date])), 12, 31))
+
+// Table: LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14
+// What: LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14. Why: Preserves the supplied calculated table expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14 =
+Calendar(Date(Year(MIN('Offer Database'[DateApplied])), 1, 1), Date(Year(MAX('Offer Database'[DateApplied])), 12, 31))
+
+// Table: LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9
+// What: LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9. Why: Preserves the supplied calculated table expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9 =
+Calendar(Date(Year(MIN('Offer Database'[Date Approved])), 1, 1), Date(Year(MAX('Offer Database'[Date Approved])), 12, 31))
+
+// Table: LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91
+// What: LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91. Why: Preserves the supplied calculated table expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91 =
+Calendar(Date(Year(MIN('Offer Database'[DOB])), 1, 1), Date(Year(MAX('Offer Database'[DOB])), 12, 31))
+
+// Table: LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7
+// What: LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7. Why: Preserves the supplied calculated table expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7 =
+Calendar(Date(Year(MIN('Offer Database'[StartDate])), 1, 1), Date(Year(MAX('Offer Database'[StartDate])), 12, 31))
+
+// Table: LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57
+// What: LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57. Why: Preserves the supplied calculated table expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57 =
+Calendar(Date(Year(MIN('Offer Database'[FinishDate])), 1, 1), Date(Year(MAX('Offer Database'[FinishDate])), 12, 31))
+
+// Table: DAXSegRankTable
+// What: DAXSegRankTable. Why: Preserves the supplied calculated table expression for DAXSegRankTable.
+DAXSegRankTable =
+VAR Base =
+    SUMMARIZE(
+        'Offer Database',
+        'Offer Database'[OfferID],
+        'Offer Database'[08_Offer_Dax_SegKey],
+        'Offer Database'[07_Offer_Dax_SegSortKey]
+    )
+RETURN
+ADDCOLUMNS(
+    Base,
+    "SegRank",
+    COUNTROWS(
+        FILTER(
+            Base,
+            [OfferID] = EARLIER([OfferID]) &&
+            [07_Offer_Dax_SegSortKey] < EARLIER([07_Offer_Dax_SegSortKey])
+        )
+    ) + 1
+)
+
+// Table: DAXFunnelStages
+// What: DAXFunnelStages. Why: Preserves the supplied calculated table expression for DAXFunnelStages.
+DAXFunnelStages =
+DATATABLE(
+    "StageName", STRING,
+    "StageOrder", INTEGER,
+    {
+        {"Application Submitted", 1},
+        {"Assessed / Decisioned", 2},
+        {"Offer Accepted (Student)", 3},
+        {"Enrolled / Active", 4},
+        {"Graduated", 5}
+    }
+)
+
+// Table: LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869
+// What: LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869. Why: Preserves the supplied calculated table expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869 =
+Calendar(Date(Year(MIN('Offer_Detail'[DateApplied])), 1, 1), Date(Year(MAX('Offer_Detail'[DateApplied])), 12, 31))
+
+// Table: LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9
+// What: LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9. Why: Preserves the supplied calculated table expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9 =
+Calendar(Date(Year(MIN('Offer_Detail'[Date Approved])), 1, 1), Date(Year(MAX('Offer_Detail'[Date Approved])), 12, 31))
+
+// Table: LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd
+// What: LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd. Why: Preserves the supplied calculated table expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd =
+Calendar(Date(Year(MIN('Offer_Detail'[DOB])), 1, 1), Date(Year(MAX('Offer_Detail'[DOB])), 12, 31))
+
+// Table: LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1
+// What: LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1. Why: Preserves the supplied calculated table expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1 =
+Calendar(Date(Year(MIN('Offer_Detail'[FinishDate])), 1, 1), Date(Year(MAX('Offer_Detail'[FinishDate])), 12, 31))
+
+// Table: AR_Reason
+// What: AR_Reason. Why: Preserves the supplied calculated table expression for AR_Reason.
+AR_Reason =
+DATATABLE ( "Reason", STRING, "Order", INTEGER, { { "Attendance below 70%", 1 }, { "No Moodle access 30+ days", 2 }, { "Average grade below 50", 3 } } )

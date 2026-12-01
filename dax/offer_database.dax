@@ -1,0 +1,108 @@
+// What: 04_Dax_T1 Count. Why: Preserves the supplied report measure for Offer Database.
+04_Dax_T1 Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[01_Dax_Intake] = "T1")
+
+// What: 04_Dax_T2 Count. Why: Preserves the supplied report measure for Offer Database.
+04_Dax_T2 Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[01_Dax_Intake] = "T2")
+
+// What: 04_Dax_T3 Count. Why: Preserves the supplied report measure for Offer Database.
+04_Dax_T3 Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[01_Dax_Intake] = "T3")
+
+// What: 04_Dax_PQP Count. Why: Preserves the supplied report measure for Offer Database.
+04_Dax_PQP Count =
+CALCULATE(
+    [01_Dax_Intake_Volume_Offer],
+    'Offer Database'[01_Dax_Intake] IN {"PQP-Jan", "PQP-Apr", "PQP-Aug", "PQP-Other"}
+)
+
+// What: 01_Dax_Intake_Volume_Offer. Why: Preserves the supplied report measure for Offer Database.
+01_Dax_Intake_Volume_Offer =
+COUNTROWS('Offer Database')
+
+// What: 05_Dax_Active Count. Why: Preserves the supplied report measure for Offer Database.
+05_Dax_Active Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[02_Dax_Outcome] = "Active/Completed")
+
+// What: 05_Dax_Lost Count. Why: Preserves the supplied report measure for Offer Database.
+05_Dax_Lost Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[02_Dax_Outcome] = "Lost/Exit")
+
+// What: 05_Dax_Pending Count. Why: Preserves the supplied report measure for Offer Database.
+05_Dax_Pending Count =
+CALCULATE([01_Dax_Intake_Volume_Offer], 'Offer Database'[02_Dax_Outcome] = "Pending/Deferred")
+
+// What: 10_Offer_Dax_KPI_Applied. Why: Preserves the supplied report measure for Offer Database.
+10_Offer_Dax_KPI_Applied =
+CALCULATE(COUNTROWS('Offer Database'), 'Offer Database'[09_Offer_Dax_IsCurrentSegment] = 1)
+
+// What: 10_Offer_Dax_KPI_Assessed. Why: Preserves the supplied report measure for Offer Database.
+10_Offer_Dax_KPI_Assessed =
+CALCULATE([10_Offer_Dax_KPI_Applied], NOT('Offer Database'[Status] IN {"Pending", "New Application Request"}))
+
+// What: 10_Offer_Dax_KPI_StudentStage. Why: Preserves the supplied report measure for Offer Database.
+10_Offer_Dax_KPI_StudentStage =
+CALCULATE([10_Offer_Dax_KPI_Applied], 'Offer Database'[Stage] = "Student")
+
+// What: 10_Offer_Dax_KPI_Graduated. Why: Preserves the supplied report measure for Offer Database.
+10_Offer_Dax_KPI_Graduated =
+CALCULATE([10_Offer_Dax_KPI_Applied], 'Offer Database'[26_Offer_Dax_HasEverGraduated]= 1)
+
+// What: 10_Offer_Dax_KPI_EnrolledActive. Why: Preserves the supplied report measure for Offer Database.
+10_Offer_Dax_KPI_EnrolledActive =
+CALCULATE([10_Offer_Dax_KPI_Applied], 'Offer Database'[Status] IN {"Current Student", "Enrolled", "Finished", "Completed"})
+
+// What: 11_Offer_Dax_FunnelValue. Why: Preserves the supplied report measure for Offer Database.
+11_Offer_Dax_FunnelValue =
+SWITCH(
+    SELECTEDVALUE(DAXFunnelStages[StageName]),
+    "Application Submitted", [10_Offer_Dax_KPI_Applied],
+    "Assessed / Decisioned", [10_Offer_Dax_KPI_Assessed],
+    "Offer Accepted (Student)", [10_Offer_Dax_KPI_StudentStage],
+    "Enrolled / Active", [10_Offer_Dax_KPI_EnrolledActive],
+    "Graduated", [10_Offer_Dax_KPI_Graduated]
+)
+
+// What: 12_Offer_Dax_FunnelAxisMax. Why: Preserves the supplied report measure for Offer Database.
+12_Offer_Dax_FunnelAxisMax =
+ROUNDUP([10_Offer_Dax_KPI_Applied] * 1.08, -2)
+
+// What: 13_Offer_Dax_Pct_AppliedToAssessed. Why: Preserves the supplied report measure for Offer Database.
+13_Offer_Dax_Pct_AppliedToAssessed =
+DIVIDE([10_Offer_Dax_KPI_Assessed], [10_Offer_Dax_KPI_Applied])
+
+// What: 13_Offer_Dax_Pct_AssessedToStudent. Why: Preserves the supplied report measure for Offer Database.
+13_Offer_Dax_Pct_AssessedToStudent =
+DIVIDE([10_Offer_Dax_KPI_StudentStage], [10_Offer_Dax_KPI_Assessed])
+
+// What: 13_Offer_Dax_Pct_StudentToActive. Why: Preserves the supplied report measure for Offer Database.
+13_Offer_Dax_Pct_StudentToActive =
+DIVIDE([10_Offer_Dax_KPI_EnrolledActive], [10_Offer_Dax_KPI_StudentStage])
+
+// What: 13_Offer_Dax_Pct_ActiveToGraduated. Why: Preserves the supplied report measure for Offer Database.
+13_Offer_Dax_Pct_ActiveToGraduated =
+DIVIDE([10_Offer_Dax_KPI_Graduated], [10_Offer_Dax_KPI_EnrolledActive])
+
+// What: 14_Offer_Dax_KPI_CurrentlyActive. Why: Preserves the supplied report measure for Offer Database.
+14_Offer_Dax_KPI_CurrentlyActive =
+CALCULATE([10_Offer_Dax_KPI_Applied], 'Offer Database'[Status] = "Current Student")
+
+// What: 13_Offer_Dax_Pct_AppliedToActive. Why: Preserves the supplied report measure for Offer Database.
+13_Offer_Dax_Pct_AppliedToActive =
+DIVIDE([10_Offer_Dax_KPI_EnrolledActive], [10_Offer_Dax_KPI_Applied])
+
+// What: 20_Offer_Dax_KPI_ApplicationsLogged. Why: Preserves the supplied report measure for Offer Database.
+20_Offer_Dax_KPI_ApplicationsLogged =
+CALCULATE(COUNTROWS('Offer Database'), 'Offer Database'[09_Offer_Dax_IsCurrentSegment] = 1)
+
+// What: 22_Offer_Dax_StatusColor. Why: Preserves the supplied report measure for Offer Database.
+22_Offer_Dax_StatusColor =
+SWITCH(
+    SELECTEDVALUE('Offer Database'[21_Offer_Dax_StatusRAG]),
+    "Progressing / Positive", "#0F766E",
+    "Paused / Under Review", "#F97316",
+    "Exit / Risk", "#DC2626",
+    "New / Unassessed", "#94A3B8",
+    "#94A3B8"
+)

@@ -1,0 +1,201 @@
+// What: 02DAX_Fail Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+02DAX_Fail Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "F"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    ))
+
+// What: 01DAX_Pass Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+01DAX_Pass Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "P"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 03DAX_HD Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+03DAX_HD Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "HD"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 04DAX_D Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+04DAX_D Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "D"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 05DAX_Cr Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+05DAX_Cr Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "CR"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 06DAX_WW Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+06DAX_WW Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "WW"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    ),
+    0
+)
+
+// What: 07DAX_AF Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+07DAX_AF Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] = "AF"
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW","AF"}
+    ),
+    0
+)
+
+// What: 08Dax_Progression_Rate. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+08Dax_Progression_Rate =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( Subject_Enrolment_Grade ),
+        Subject_Enrolment_Grade[AF GRADE] IN { "HD", "D", "CR", "P" }
+    ) + 0,
+    CALCULATE (
+        COUNTROWS ( Subject_Enrolment_Grade ),
+        Subject_Enrolment_Grade[AF GRADE] IN { "HD", "D", "CR", "P", "F", "WW" }
+    )
+)
+
+// What: 09Dax_HD+D. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+09Dax_HD+D =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D"}
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 10Dax_Cr+P. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+10Dax_Cr+P =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"CR","P"}
+    ),
+    CALCULATE(
+        COUNTROWS(Subject_Enrolment_Grade),
+        Subject_Enrolment_Grade[AF GRADE] IN {"HD","D","CR","P","F","WW"}
+    )
+)
+
+// What: 16_Dax_RAG Amber and Red Flagged Student Count. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+16_Dax_RAG Amber and Red Flagged Student Count =
+CALCULATE (
+    DISTINCTCOUNT ( Subject_Enrolment_Grade[StudentId] ),
+    FILTER (
+        VALUES ( Subject_Enrolment_Grade[AgentName] ),
+        CALCULATE ( [13Dax_Is_Reliable_Agent] ) = 1
+            && CALCULATE ( [08Dax_Progression_Rate] ) < 0.85
+    )
+)
+
+// What: 17_Dax_RAG Header Text. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+17_Dax_RAG Header Text =
+FORMAT ( [14_Dax_Red Agent Count], "0" ) & " / " & FORMAT ( [13_Dax_Amber Agent Count], "0" )
+
+// What: 12Dax_Graded_Rows. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+12Dax_Graded_Rows =
+CALCULATE (
+    COUNTROWS ( Subject_Enrolment_Grade ),
+    Subject_Enrolment_Grade[AF GRADE] IN { "HD", "D", "CR", "P", "F", "WW" }
+)
+
+// What: 25Dax_Pass_Rows. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+25Dax_Pass_Rows =
+CALCULATE (
+    COUNTROWS ( Subject_Enrolment_Grade ),
+    Subject_Enrolment_Grade[AF GRADE] IN { "HD", "D", "CR", "P" }
+)
+
+// What: 26Dax_FailWW_Rows. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+26Dax_FailWW_Rows =
+[12Dax_Graded_Rows] - [25Dax_Pass_Rows]
+
+// What: 31Dax_Overall_Progression_Rate_Reliable. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+31Dax_Overall_Progression_Rate_Reliable =
+CALCULATE (
+    [08Dax_Progression_Rate],
+    FILTER (
+        VALUES ( Subject_Enrolment_Grade[AgentName] ),
+        CALCULATE ( [13Dax_Is_Reliable_Agent] ) = 1
+    )
+)
+
+// What: 32Dax_Students_Covered_Reliable. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+32Dax_Students_Covered_Reliable =
+CALCULATE (
+    DISTINCTCOUNT ( Subject_Enrolment_Grade[StudentId] ),
+    FILTER (
+        VALUES ( Subject_Enrolment_Grade[AgentName] ),
+        CALCULATE ( [13Dax_Is_Reliable_Agent] ) = 1
+    )
+)
+
+// What: 33Dax_Total_Students. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+33Dax_Total_Students =
+DISTINCTCOUNT ( Subject_Enrolment_Grade[StudentId] )
+
+// What: 34Dax_Students_Covered_Pct. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+34Dax_Students_Covered_Pct =
+DIVIDE ( [32Dax_Students_Covered_Reliable], [33Dax_Total_Students] )
+
+// What: 35Dax_Students_Covered_Text. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+35Dax_Students_Covered_Text =
+FORMAT ( [32Dax_Students_Covered_Reliable], "0" ) & " / " & FORMAT ( [33Dax_Total_Students], "0" )
+
+// What: 44Dax_RAG Header Text All. Why: Preserves the supplied report measure for Subject_Enrolment_Grade.
+44Dax_RAG Header Text All =
+FORMAT ( COALESCE ( [43Dax_Red_Agent_Count_All], 0 ), "0" )
+    & " / "
+    & FORMAT ( COALESCE ( [42Dax_Amber_Agent_Count_All], 0 ), "0" )

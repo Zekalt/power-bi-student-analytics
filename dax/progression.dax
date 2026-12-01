@@ -1,0 +1,19 @@
+// What: B01_Total Enrolled. Why: Preserves the supplied report measure for Progression.
+B01_Total Enrolled =
+CALCULATE(SUM(Progression[Enrolled]), Progression[Version] = "Auto")
+
+// What: B02_Continuing. Why: Preserves the supplied report measure for Progression.
+B02_Continuing =
+CALCULATE(SUM(Progression[Enrolled]), FILTER(Progression, Progression[Version] = "Auto" && Progression[CohortKey] < Progression[EnrolledTermKey]))
+
+// What: B03_New Commencements. Why: Preserves the supplied report measure for Progression.
+B03_New Commencements =
+CALCULATE(SUM(Progression[Enrolled]), FILTER(Progression, Progression[Version] = "Auto" && Progression[CohortKey] = Progression[EnrolledTermKey]))
+
+// What: B04_Enrolled % Commenced. Why: Preserves the supplied report measure for Progression.
+B04_Enrolled % Commenced =
+DIVIDE(SUM(Progression[Enrolled]), SUM(Progression[Commenced]))
+
+// What: B09_Enrolled Card Title. Why: Preserves the supplied report measure for Progression.
+B09_Enrolled Card Title =
+"TOTAL ENROLLED, " & UPPER(SUBSTITUTE(CALCULATE(MAX(Progression[Term]), Progression[Version] = "Auto"), " (Auto)", ""))

@@ -1,0 +1,35 @@
+// What: 01_Nat CoE % Offers. Why: Preserves the supplied report measure for Offer_Detail.
+01_Nat CoE % Offers =
+DIVIDE(SUM(Offer_Detail[IsCoE]), SUM(Offer_Detail[Offer]))
+
+// What: 02_Nat Starts % CoE. Why: Preserves the supplied report measure for Offer_Detail.
+02_Nat Starts % CoE =
+DIVIDE(SUM(Offer_Detail[IsStart]), SUM(Offer_Detail[IsCoE]))
+
+// What: 05_Term Label. Why: Preserves the supplied report measure for Offer_Detail.
+05_Term Label =
+UPPER(MAX(Offer_Detail[Cohort]))
+
+// What: 06_Offers Title. Why: Preserves the supplied report measure for Offer_Detail.
+06_Offers Title =
+"OFFERS, " & [05_Term Label]
+
+// What: 07_CoE Title. Why: Preserves the supplied report measure for Offer_Detail.
+07_CoE Title =
+"COE ISSUED, " & [05_Term Label]
+
+// What: 08_Starts Title. Why: Preserves the supplied report measure for Offer_Detail.
+08_Starts Title =
+"COURSE COMMENCED, " & [05_Term Label]
+
+// What: 09_Starts % CoE Title. Why: Preserves the supplied report measure for Offer_Detail.
+09_Starts % CoE Title =
+"STARTS % COE, " & [05_Term Label]
+
+// What: 10_Funnel Title. Why: Preserves the supplied report measure for Offer_Detail.
+10_Funnel Title =
+"CONVERSION FUNNEL, " & [05_Term Label]
+
+// What: 11_Nationality Title. Why: Preserves the supplied report measure for Offer_Detail.
+11_Nationality Title =
+"CONVERSION BY NATIONALITY, " & [05_Term Label]

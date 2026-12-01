@@ -1,0 +1,3 @@
+// What: B07_Return Rate. Why: Preserves the supplied report measure for ReturnRate.
+B07_Return Rate =
+SUM(ReturnRate[Rate])

@@ -1,0 +1,764 @@
+// Table: DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200
+// What: Year. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200.
+'DateTableTemplate_aa781d8b-43a1-476d-a6be-4dd8bfe0a200'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1.
+'LocalDateTable_2fe0c727-7d8a-4fe8-99d1-03d0b93c81c1'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc.
+'LocalDateTable_1e3c929a-4954-4dce-b24d-bdab310d89bc'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c.
+'LocalDateTable_5913fc57-7c27-4c33-8314-5e4cc659360c'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_36147713-c197-48bf-9940-12730adfedcb
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_36147713-c197-48bf-9940-12730adfedcb.
+'LocalDateTable_36147713-c197-48bf-9940-12730adfedcb'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16.
+'LocalDateTable_ecab2f9c-983d-4fd2-b94d-32ede1400f16'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325.
+'LocalDateTable_c43226ef-d09c-4648-a2b2-185cb5898325'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817.
+'LocalDateTable_e6594bec-31bf-4333-8e29-6d9315c57817'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0.
+'LocalDateTable_ccd28286-18f6-4ca2-8ecc-4012baf293b0'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383.
+'LocalDateTable_96ff2c95-a673-4840-8195-7566732b4383'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac.
+'LocalDateTable_e129200a-9ef5-4cee-8143-f31ad1c0d2ac'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c.
+'LocalDateTable_63309e2c-dd81-4c75-b8ff-7ffb58dc936c'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c.
+'LocalDateTable_8a17c91d-3019-4e7e-8b32-1cab0a17bb8c'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24.
+'LocalDateTable_c3aae7c2-d5e1-4555-8adf-02ece22eed24'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1.
+'LocalDateTable_1a5d66ff-6f8e-4126-9896-c86ef004cce1'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85.
+'LocalDateTable_760f9036-f961-4720-aec1-f5483c9acb85'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14.
+'LocalDateTable_a5620a15-4daa-4328-ae87-2580afccac14'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9.
+'LocalDateTable_5c10795f-77bb-459d-a085-d4fafdc825e9'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91.
+'LocalDateTable_1e0b5b49-eae3-4687-9856-70ba1d56ba91'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7.
+'LocalDateTable_58ded206-7f47-4945-888e-7a2549a65cf7'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57.
+'LocalDateTable_3e72cbf1-e42e-4b63-afee-575a88301a57'[Day] =
+DAY([Date])
+
+// Table: Offer Database
+// What: 01_Dax_Intake. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[01_Dax_Intake] =
+VAR IsPQP = CONTAINSSTRING('Offer Database'[CourseName], "PQP")
+VAR M = MONTH('Offer Database'[StartDate])
+RETURN
+    SWITCH(
+        TRUE(),
+        IsPQP && M IN {12, 1, 2}, "T1",
+        IsPQP && M IN {3, 4, 5},  "T2",
+        IsPQP && M IN {6, 7, 8},  "T3",
+        IsPQP,                    "PQP-Other",
+        NOT IsPQP && M IN {1,2, 3, 4, 5}, "T1",
+        NOT IsPQP && M IN {6, 7, 8, 9}, "T2",
+        NOT IsPQP && M IN {10, 11, 12}, "T3",
+        "Other"
+    )
+
+// What: 02_Dax_Outcome. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[02_Dax_Outcome] =
+VAR s = 'Offer Database'[Status]
+RETURN
+    SWITCH(
+        TRUE(),
+        s IN {"Graduated", "Finished", "Completed", "Current Student", "Enrolled"}, "Active/Completed",
+        s IN {"Cancelled", "Did Not Commence", "Withdrawn", "Offshore Visa Refusal", "Reported", "Rejected", "Expired Offer"}, "Lost/Exit",
+        "Pending/Deferred"
+    )
+
+// What: 03_Dax_StartYear. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[03_Dax_StartYear] =
+YEAR('Offer Database'[StartDate])
+
+// What: 06_Offer_Dax_SegCategory. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[06_Offer_Dax_SegCategory] =
+SWITCH(
+    TRUE(),
+    'Offer Database'[StartDate] <= TODAY() &&
+        (ISBLANK('Offer Database'[FinishDate]) || 'Offer Database'[FinishDate] >= TODAY()), 1,
+    'Offer Database'[StartDate] <= TODAY(), 2,
+    3
+)
+
+// What: 07_Offer_Dax_SegSortKey. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[07_Offer_Dax_SegSortKey] =
+VAR Cat = [06_Offer_Dax_SegCategory]
+VAR IsNotActive = IF('Offer Database'[Status] IN {"Current Student", "Enrolled"}, 0, 1)
+VAR DateComponent = IF(Cat = 3, INT('Offer Database'[StartDate]), -INT('Offer Database'[StartDate]))
+RETURN
+    Cat * 1000000000 + IsNotActive * 1000000 + DateComponent
+
+// What: 08_Offer_Dax_SegKey. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[08_Offer_Dax_SegKey] =
+'Offer Database'[OfferID] & "|" & FORMAT('Offer Database'[StartDate], "YYYYMMDD")
+
+// What: 09_Offer_Dax_IsCurrentSegment. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[09_Offer_Dax_IsCurrentSegment] =
+VAR CurRank =
+    LOOKUPVALUE(
+        DAXSegRankTable[SegRank],
+        DAXSegRankTable[08_Offer_Dax_SegKey], 'Offer Database'[08_Offer_Dax_SegKey]
+    )
+RETURN IF(CurRank = 1, 1, 0)
+
+// What: 16_Offer_Dax_IsFirstApplication. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[16_Offer_Dax_IsFirstApplication] =
+IF(
+    'Offer Database'[DateApplied] =
+        CALCULATE(MIN('Offer Database'[DateApplied]), ALLEXCEPT('Offer Database', 'Offer Database'[OfferID])),
+    1, 0
+)
+
+// What: 18_Offer_Dax_ApplicationQuarter. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[18_Offer_Dax_ApplicationQuarter] =
+YEAR('Offer Database'[DateApplied]) & "Q" & ROUNDUP(MONTH('Offer Database'[DateApplied])/3, 0)
+
+// What: 19_Offer_Dax_ApplicationQuarterSort. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[19_Offer_Dax_ApplicationQuarterSort] =
+YEAR('Offer Database'[DateApplied]) * 10 + ROUNDUP(MONTH('Offer Database'[DateApplied])/3, 0)
+
+// What: 21_Offer_Dax_StatusRAG. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[21_Offer_Dax_StatusRAG] =
+SWITCH(
+    'Offer Database'[Status],
+    "Offered", "Progressing / Positive",
+    "Current Student", "Progressing / Positive",
+    "Enrolled", "Progressing / Positive",
+    "Graduated", "Progressing / Positive",
+    "Finished", "Progressing / Positive",
+    "Completed", "Progressing / Positive",
+    "Deferred", "Paused / Under Review",
+    "Pending", "Paused / Under Review",
+    "ReConsider", "Paused / Under Review",
+    "Rejected", "Exit / Risk",
+    "Cancelled", "Exit / Risk",
+    "Did Not Commence", "Exit / Risk",
+    "Offshore Visa Refusal", "Exit / Risk",
+    "Reported", "Exit / Risk",
+    "Withdrawn", "Exit / Risk",
+    "Expired Offer", "Exit / Risk",
+    "New Application Request", "New / Unassessed",
+    "New Course Request", "New / Unassessed",
+    "New / Unassessed"
+)
+
+// What: 25_Offer_Dax_CurrentLabel. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[25_Offer_Dax_CurrentLabel] =
+IF('Offer Database'[09_Offer_Dax_IsCurrentSegment] = 1, "✓", "")
+
+// What: 26_Offer_Dax_HasEverGraduated. Why: Preserves the supplied calculated column expression for Offer Database.
+'Offer Database'[26_Offer_Dax_HasEverGraduated] =
+IF(
+    CALCULATE(
+        COUNTROWS('Offer Database'),
+        ALLEXCEPT('Offer Database', 'Offer Database'[OfferID]),
+        'Offer Database'[Status] = "Graduated"
+    ) > 0,
+    1, 0
+)
+
+// Table: CoE and Student
+// What: 15_Dax_Program Short Name. Why: Preserves the supplied calculated column expression for CoE and Student.
+'CoE and Student'[15_Dax_Program Short Name] =
+SWITCH (
+    'CoE and Student'[Course Name],
+    "Master of Data Science", "MDS",
+    "Graduate Diploma in Data Science", "GDDS",
+    "Graduate Certificate in Data Science", "GCDS",
+    "Master of Business Administration", "MBA",
+    "Postgraduate Qualifying Program (PQP)", "PQP",
+    "Bachelor of Computing", "Bcomp",
+    "Study Abroad (2 Trimesters)", "SAP-2Trimester",
+    "Unknown"
+)
+
+// Table: LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869.
+'LocalDateTable_27453084-f46d-4b4c-8c58-44971bdd2869'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9.
+'LocalDateTable_25ace81b-53be-400a-912f-4a01aade31f9'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd.
+'LocalDateTable_ff1767b3-42ae-4ff5-922a-d076e87443cd'[Day] =
+DAY([Date])
+
+// Table: LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1
+// What: Year. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[Year] =
+YEAR([Date])
+
+// What: MonthNo. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[MonthNo] =
+MONTH([Date])
+
+// What: Month. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[Month] =
+FORMAT([Date], "MMMM")
+
+// What: QuarterNo. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[QuarterNo] =
+INT(([MonthNo] + 2) / 3)
+
+// What: Quarter. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[Quarter] =
+"Qtr " & [QuarterNo]
+
+// What: Day. Why: Preserves the supplied calculated column expression for LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1.
+'LocalDateTable_a5aeca42-9641-4e7e-bd62-a7ac9b1463f1'[Day] =
+DAY([Date])
+
+// Table: ReportData_Course_Status
+// What: 14_Age Group Order. Why: Preserves the supplied calculated column expression for ReportData_Course_Status.
+'ReportData_Course_Status'[14_Age Group Order] =
+VAR a = ReportData_Course_Status[Age] RETURN SWITCH(TRUE(), ISBLANK(a), 7, a < 20, 1, a < 25, 2, a < 30, 3, a < 35, 4, a < 40, 5, 6)

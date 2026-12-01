@@ -1,0 +1,96 @@
+// What: 02_Dax_Onshore CoE %. Why: Preserves the supplied report measure for CoE and Student.
+02_Dax_Onshore CoE % =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( 'CoE and Student' ),
+        'CoE and Student'[COE Type] = "Onshore COE",
+         NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+    ),
+    CALCULATE (
+        COUNTROWS ( 'CoE and Student' ),
+         NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+    
+))
+
+// What: 03_Dax_Offshore CoE %. Why: Preserves the supplied report measure for CoE and Student.
+03_Dax_Offshore CoE % =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( 'CoE and Student' ),
+        'CoE and Student'[COE Type] = "Offshore COE",
+         NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+    ),
+    CALCULATE (
+        COUNTROWS ( 'CoE and Student' ),
+         NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+    
+))
+
+// What: 01_Dax_Intake Volume. Why: Preserves the supplied report measure for CoE and Student.
+01_Dax_Intake Volume =
+CALCULATE (
+    COUNTROWS ( 'CoE and Student' ),
+    NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+)
+
+// What: 05_Dax_Active CoE Rows (Course Mix). Why: Preserves the supplied report measure for CoE and Student.
+05_Dax_Active CoE Rows (Course Mix) =
+CALCULATE (
+    COUNTROWS ( 'CoE and Student'),
+     NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+)
+
+// What: 09_Dax_Courses Offered Active. Why: Preserves the supplied report measure for CoE and Student.
+09_Dax_Courses Offered Active =
+CALCULATE (
+    DISTINCTCOUNT ( 'CoE and Student'[Course Name] ),
+     NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+)
+
+// What: 10_Dax_Peak Intake Quarter Label. Why: Preserves the supplied report measure for CoE and Student.
+10_Dax_Peak Intake Quarter Label =
+VAR SummaryTable =
+    ADDCOLUMNS (
+        VALUES ( 'CoE and Student'[IntakeTrimester] ),
+        "Vol", [01_Dax_Intake Volume]
+    )
+VAR MaxVol = MAXX ( SummaryTable, [Vol] )
+VAR PeakRow = FILTER ( SummaryTable, [Vol] = MaxVol )
+VAR PeakQ = CONCATENATEX ( PeakRow, 'CoE and Student'[IntakeTrimester], ", " )
+RETURN
+    PeakQ & " · " & MaxVol & " active"
+
+// What: 11_Dax_Intake Volume (Actual). Why: Preserves the supplied report measure for CoE and Student.
+11_Dax_Intake Volume (Actual) =
+CALCULATE ( [01_Dax_Intake Volume], 'CoE and Student'[IntakeType] = "Current" )
+
+// What: 12_Dax_Intake Volume (Planned). Why: Preserves the supplied report measure for CoE and Student.
+12_Dax_Intake Volume (Planned) =
+CALCULATE ( [01_Dax_Intake Volume], 'CoE and Student'[IntakeType] = "Future" )
+
+// What: 04_Dax_Active_Students. Why: Preserves the supplied report measure for CoE and Student.
+04_Dax_Active_Students =
+CALCULATE (
+    DISTINCTCOUNT ( 'CoE and Student'[Provider Student ID] ),
+      NOT ( 'CoE and Student'[COE Status] IN { "Cancelled", "Finished" } )
+)
+
+// What: 16_DaxTop Course Concentration %. Why: Preserves the supplied report measure for CoE and Student.
+16_DaxTop Course Concentration % =
+VAR ActiveTotal = [01_Dax_Intake Volume]
+VAR TopCourseCount =
+    MAXX(
+        ALL('CoE and Student'[Course Name]),
+        CALCULATE([01_Dax_Intake Volume])
+    )
+RETURN
+DIVIDE(
+    TopCourseCount,
+    CALCULATE([01_Dax_Intake Volume], ALL('CoE and Student'[Course Name]))
+)
+
+// What: 17_Dax_Concentration Flag Text. Why: Preserves the supplied report measure for CoE and Student.
+17_Dax_Concentration Flag Text =
+VAR Share = [16_DaxTop Course Concentration %]
+RETURN
+IF(Share >= 0.50, "High concentration: " & FORMAT(Share, "0.0%") & " share", "")

@@ -1,0 +1,19 @@
+// What: B05_First-Year Attrition. Why: Preserves the supplied report measure for FirstYear.
+B05_First-Year Attrition =
+DIVIDE(SUM(FirstYear[R1]) - SUM(FirstYear[R2]) - SUM(FirstYear[R3]), SUM(FirstYear[R1]))
+
+// What: B06_Latest Cohort Attrition. Why: Preserves the supplied report measure for FirstYear.
+B06_Latest Cohort Attrition =
+VAR k = MAX(FirstYear[CohortKey]) RETURN CALCULATE([B05_First-Year Attrition], FirstYear[CohortKey] = k)
+
+// What: B08_Attrition Card Title. Why: Preserves the supplied report measure for FirstYear.
+B08_Attrition Card Title =
+VAR k = MAX(FirstYear[CohortKey]) RETURN "FIRST-YEAR ATTRITION, " & UPPER(CALCULATE(MAX(FirstYear[Cohort Label]), FirstYear[CohortKey] = k))
+
+// What: B10_Attrition Bar Color. Why: Preserves the supplied report measure for FirstYear.
+B10_Attrition Bar Color =
+IF(MAX(FirstYear[CohortKey]) = CALCULATE(MAX(FirstYear[CohortKey]), ALL(FirstYear)), "#C0392B", "#E07B39")
+
+// What: B11_Attrition Bar Label. Why: Preserves the supplied report measure for FirstYear.
+B11_Attrition Bar Label =
+FORMAT([B05_First-Year Attrition], "0.0%") & " (n=" & FORMAT(SUM(FirstYear[R1]), "0") & ")"

@@ -1,0 +1,11 @@
+// What: 01_CoE % Offers. Why: Preserves the supplied report measure for Conversion.
+01_CoE % Offers =
+DIVIDE(SUM(Conversion[CoE]), SUM(Conversion[Offers]))
+
+// What: 02_Starts % Offers. Why: Preserves the supplied report measure for Conversion.
+02_Starts % Offers =
+DIVIDE(SUM(Conversion[Starts]), SUM(Conversion[Offers]))
+
+// What: 03_Starts % CoE. Why: Preserves the supplied report measure for Conversion.
+03_Starts % CoE =
+DIVIDE(SUM(Conversion[Starts]), SUM(Conversion[CoE]))
