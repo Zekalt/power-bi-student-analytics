@@ -1,6 +1,6 @@
 # Student analytics dashboard
 
-*A synthetic dataset powers this report; the page layout follows the structure of the real report.*
+*The page images are exported from my real Power BI report. Before exporting, I pointed every query at anonymised copies of the source exports: student IDs, names, agents and contact details are replaced, about 8% of students are removed and the numbers are shifted, so no figure on these pages is real.*
 
 I built this dashboard to follow a student journey from application through enrolment and progression. The repo uses generated records and generic course codes so the examples can be explored without institutional data.
 
@@ -8,7 +8,7 @@ I built this dashboard to follow a student journey from application through enro
 
 The lifecycle page follows applications through assessment, acceptance, active enrolment and graduation. Funnel stages use nested populations, so later counts cannot exceed earlier counts. The CoE and intake pages show status, start periods and student mix. Demographics and recruitment conversion add context by course, nationality and trimester. Retention follows cohorts from their first observed study period.
 
-With the default seed and 22 October 2026 report date, the sample has 500 applications, 425 assessed, 200 students who commenced, graduated or withdrew, 125 currently studying and 50 graduates. Those 50 graduates are 25% of the became-student group. CoE location and risk fields are generated for every record; the location split varies slightly around 75% Onshore and 25% Offshore.
+The Python demo in this repo runs on its own smaller generated sample. With the default seed and 22 October 2026 report date, it has 500 applications, 425 assessed, 200 students who commenced, graduated or withdrew, 125 currently studying and 50 graduates. Those 50 graduates are 25% of the became-student group. CoE location and risk fields are generated for every record; the location split varies slightly around 75% Onshore and 25% Offshore.
 
 **The attrition denominator matters.** A cancellation count can include students who never commenced. The report separates pre-start cancellations from students who commenced and later left; attrition is left students divided by commenced students.
 
